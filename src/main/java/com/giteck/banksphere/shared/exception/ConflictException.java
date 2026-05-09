@@ -1,0 +1,1 @@
+package com.giteck.banksphere.shared.exception; import org.springframework.http.HttpStatus; public class ConflictException extends BusinessException{ public ConflictException(String m){super(m,HttpStatus.CONFLICT);} }

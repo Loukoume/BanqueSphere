@@ -1,0 +1,3 @@
+package com.giteck.banksphere.config;
+import io.swagger.v3.oas.models.*; import io.swagger.v3.oas.models.info.*; import io.swagger.v3.oas.models.security.*; import org.springframework.context.annotation.*;
+@Configuration public class OpenApiConfig{ @Bean OpenAPI openAPI(){String s="bearerAuth"; return new OpenAPI().info(new Info().title("BankSphere API").version("1.0.0").description("API REST du TP final Spring Framework")).addSecurityItem(new SecurityRequirement().addList(s)).components(new Components().addSecuritySchemes(s,new SecurityScheme().name(s).type(SecurityScheme.Type.HTTP).scheme("bearer").bearerFormat("JWT")));} }

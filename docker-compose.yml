@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: banksphere-postgres
+    environment:
+      POSTGRES_DB: banksphere
+      POSTGRES_USER: banksphere
+      POSTGRES_PASSWORD: banksphere
+    ports:
+      - "5432:5432"
+    volumes:
+      - banksphere_pgdata:/var/lib/postgresql/data
+volumes:
+  banksphere_pgdata:

@@ -1,0 +1,1 @@
+package com.giteck.banksphere.transaction.dto; import jakarta.validation.constraints.*; import java.math.*; public record TransferRequest(@NotNull Long sourceAccountId,Long targetAccountId,Long beneficiaryId,@NotNull @DecimalMin("0.01") BigDecimal amount,String reason,String otpCode){}

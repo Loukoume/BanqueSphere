@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: banksphere-backend
+  profiles:
+    active: dev
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8080
+banksphere:
+  business:
+    default-initial-balance: 25000
+    default-currency: XOF
+    default-transfer-fee: 500
+    default-daily-transfer-limit: 2000000
+    strong-validation-threshold: 500000
+    external-transfers-enabled: true
+    document-storage-path: ./target/generated-documents
+  security:
+    jwt:
+      secret: "CHANGE_ME_WITH_A_LONG_SECRET_KEY_OF_AT_LEAST_64_CHARS_FOR_BANKSPHERE_DEMO_2026"
+      expiration-seconds: 3600
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: when_authorized
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

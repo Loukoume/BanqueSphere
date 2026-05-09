@@ -1,0 +1,1 @@
+package com.giteck.banksphere.identity.dto; import java.util.Set; public record AuthResponse(String accessToken,String tokenType,long expiresInSeconds,Long userId,String email,String fullName,Set<String> roles){}

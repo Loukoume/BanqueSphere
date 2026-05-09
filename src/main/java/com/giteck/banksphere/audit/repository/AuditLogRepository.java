@@ -1,0 +1,1 @@
+package com.giteck.banksphere.audit.repository; import com.giteck.banksphere.audit.domain.AuditLog; import org.springframework.data.domain.*; import org.springframework.data.jpa.repository.JpaRepository; public interface AuditLogRepository extends JpaRepository<AuditLog,Long>{Page<AuditLog> findByActionContainingIgnoreCase(String a,Pageable p);}

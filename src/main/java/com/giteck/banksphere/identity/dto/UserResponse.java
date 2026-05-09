@@ -1,0 +1,1 @@
+package com.giteck.banksphere.identity.dto; import com.giteck.banksphere.identity.domain.*; import java.time.*; import java.util.*; public record UserResponse(Long id,String customerNumber,String firstName,String lastName,String email,String phoneNumber,UserStatus status,KycStatus kycStatus,Set<String> roles,LocalDateTime lastLoginAt){}

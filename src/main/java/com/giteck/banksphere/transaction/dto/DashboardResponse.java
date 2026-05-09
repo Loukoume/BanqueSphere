@@ -1,0 +1,1 @@
+package com.giteck.banksphere.transaction.dto; import java.math.*; import java.util.*; public record DashboardResponse(BigDecimal totalBalance,long activeAccounts,long totalTransactions,List<TransactionResponse> recentTransactions){}

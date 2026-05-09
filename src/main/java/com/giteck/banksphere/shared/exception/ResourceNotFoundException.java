@@ -1,0 +1,1 @@
+package com.giteck.banksphere.shared.exception; import org.springframework.http.HttpStatus; public class ResourceNotFoundException extends BusinessException{ public ResourceNotFoundException(String m){super(m,HttpStatus.NOT_FOUND);} }

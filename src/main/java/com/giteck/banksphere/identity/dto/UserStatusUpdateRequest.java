@@ -1,0 +1,1 @@
+package com.giteck.banksphere.identity.dto; import com.giteck.banksphere.identity.domain.UserStatus; import jakarta.validation.constraints.NotNull; public record UserStatusUpdateRequest(@NotNull UserStatus status){}

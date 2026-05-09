@@ -1,0 +1,1 @@
+package com.giteck.banksphere.identity.dto; import jakarta.validation.constraints.*; public record UpdateProfileRequest(@NotBlank String firstName,@NotBlank String lastName,@Email String email,String phoneNumber,String street,String city,String country){}

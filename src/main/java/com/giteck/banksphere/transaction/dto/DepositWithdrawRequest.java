@@ -1,0 +1,1 @@
+package com.giteck.banksphere.transaction.dto; import jakarta.validation.constraints.*; import java.math.*; public record DepositWithdrawRequest(@NotNull Long accountId,@NotNull @DecimalMin("0.01") BigDecimal amount,String reason){}

@@ -1,0 +1,1 @@
+package com.giteck.banksphere.transaction.dto; import java.math.*; public record AdminDashboardResponse(long totalClients,long activeAccounts,long successfulTransactions,BigDecimal totalFeesCollected){}

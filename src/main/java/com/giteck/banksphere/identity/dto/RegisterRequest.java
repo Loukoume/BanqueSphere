@@ -1,0 +1,1 @@
+package com.giteck.banksphere.identity.dto; import jakarta.validation.constraints.*; import java.time.LocalDate; public record RegisterRequest(@NotBlank String firstName,@NotBlank String lastName,@Email @NotBlank String email,@NotBlank String phoneNumber,@Size(min=8) String password,String street,String city,String country,String kycReference,LocalDate birthDate){}
